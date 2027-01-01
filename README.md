@@ -20,7 +20,11 @@ How do sensing modality, sensor orientation and measurement range influence the 
 
 ## Experimental design
 
+<img width="1402" height="783" alt="Zrzut ekranu 2027-01-1 o 16 27 13" src="https://github.com/user-attachments/assets/b6961258-d0ed-4d4f-a212-07aeb7b5621d" />
+
 The demonstrator uses a static 10 × 8 m room containing four obstacles. RGB and depth views are simplified perspective proxies; the planar LiDAR proxy casts 180 equally spaced rays over 360°. Each measurement corresponds to the first intersection with the reference geometry, subject to range.
+
+<img width="835" height="679" alt="Zrzut ekranu 2027-01-1 o 16 28 44" src="https://github.com/user-attachments/assets/778a21b5-4261-41bb-a8e5-629830aac695" />
 
 | Variable | Available control |
 |---|---|
